@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Kalshi Drive Backup</title><style>
+html { color-scheme: light dark; font: 110%/1.65 system-ui,sans-serif }
+body { max-width: 44rem; margin: 9vh auto; padding: 0 1.4rem }
+h1,h2 { line-height: 1.2 } h2 { font-size: 1.2rem; margin-top: 2rem }
+</style></head><body><main><p><a href="../">Kalshi Drive Backup</a></p><h1>Privacy policy</h1>
+<p>This personal backup utility uses Google account information and Drive files solely to operate the owner’s backup and restore process.</p>
+<h2>Data and access</h2><p>The utility checks the authorized account’s email address to confirm the destination. It requests the Google Drive file scope (<code>drive.file</code>) to manage files created by or explicitly opened with the application. It reads file names, sizes and checksums for incremental copies. During recovery it reads the selected file and its manifest to verify integrity.</p>
+<h2>Storage and sharing</h2><p>The backup service runs on the operator’s VM. OAuth credentials are stored in its restricted service configuration. Backups and manifests are stored in the operator’s Google Drive. Individual files are staged temporarily on the VM during transfer or recovery. The utility does not sell Google user data or use it for advertising.</p>
+<h2>Retention and control</h2><p>The operator controls retention. Removing an archive from the source does not delete the Drive copy. The operator can delete backups in Drive and revoke future access through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revocation leaves previously uploaded files in Drive.</p>
+<h2>Contact</h2><p>For questions about the utility, use the support contact shown on its Google consent screen.</p></main></body></html>
